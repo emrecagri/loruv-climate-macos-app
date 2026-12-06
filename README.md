@@ -2,7 +2,7 @@
 
 [🇹🇷 Türkçe](#turkce) | [🇬🇧 English](#english)
 
-<p align="center"><img src="Loruv%20Climate/Assets.xcassets/AppIcon.appiconset/icon-128%402x.png" width="120" alt="Loruv Climate icon"></p>
+<p align="center"><img src="Loruv%20Climate/Assets.xcassets/AppIcon.appiconset/icon-128%402x.png" width="120" alt="Loruv Climate icon"> Blog: https://emrecb.com/portfolio/loruv-climate-macos-app/</p>
 
 <a id="turkce" name="turkce"></a>
 ## Türkçe
