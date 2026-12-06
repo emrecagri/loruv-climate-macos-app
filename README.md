@@ -13,6 +13,26 @@ Loruv Climate, LYWSD03MMC sıcaklık ve nem sensöründen alınan ölçümleri d
 
 Projenin amacı, ortam sıcaklığını ve bağıl nemi günlük çalışma akışını kesintiye uğratmadan takip edebilmek ve sensörün pil tüketimini sürekli bağlantı yerine ihtiyaç anında ölçüm yaparak sınırlamaktır.
 
+## Ekran Görüntüleri
+
+<table>
+  <tr>
+    <td><img src="assets/tr/1.png" width="100%" alt="Loruv Climate 1"></td>
+    <td><img src="assets/tr/2.png" width="100%" alt="Loruv Climate 2"></td>
+    <td><img src="assets/tr/3.png" width="100%" alt="Loruv Climate 3"></td>
+  </tr>
+  <tr>
+    <td><img src="assets/tr/4.png" width="100%" alt="Loruv Climate 4"></td>
+    <td><img src="assets/tr/5.png" width="100%" alt="Loruv Climate 5"></td>
+    <td><img src="assets/tr/6.png" width="100%" alt="Loruv Climate 6"></td>
+  </tr>
+  <tr>
+    <td><img src="assets/tr/7.png" width="100%" alt="Loruv Climate 7"></td>
+    <td><img src="assets/tr/8.png" width="100%" alt="Loruv Climate 8"></td>
+    <td><img src="assets/tr/9.png" width="100%" alt="Loruv Climate 9"></td>
+  </tr>
+</table>
+
 ### Özellikler
 
 - Menü çubuğunda sıcaklık, nem veya her iki değeri birlikte görüntüleme.
